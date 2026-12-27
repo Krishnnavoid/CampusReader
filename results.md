@@ -4,10 +4,12 @@ The original one-passage assistant answered 10 of 25 questions correctly. Increa
 
 | Model | Max words per passage | Passages | Correct | Easy | Hard | Correctly declined | Unsupported | Mean seconds | Peak MiB |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0.5B | 110 | 1 | 10/25 | 8/10 | 1/10 | 1/5 | 10/25 | 1.98 | 533.2 |
-| 0.5B | 110 | 3 | 12/25 | 9/10 | 2/10 | 1/5 | 9/25 | 3.34 | 553.7 |
-| 1.5B | 110 | 1 | 16/25 | 8/10 | 4/10 | 4/5 | 6/25 | 3.90 | 1709.6 |
-| 1.5B | 256 | 1 | 18/25 | 8/10 | 6/10 | 4/5 | 5/25 | 4.58 | 1732.1 |
+| Qwen2.5-0.5B-Instruct | 110 | 1 | 10/25 | 8/10 | 1/10 | 1/5 | 10/25 | 1.98 | 533.2 |
+| Qwen2.5-0.5B-Instruct | 110 | 3 | 12/25 | 9/10 | 2/10 | 1/5 | 9/25 | 3.34 | 553.7 |
+| | Qwen2.5-1.5B-Instruct | 110 | 1 | 16/25 | 8/10 | 4/10 | 4/5 | 6/25 | 3.90 | 1709.6 |
+ | 110 | 1 | 16/25 | 8/10 | 4/10 | 4/5 | 6/25 | 3.90 | 1709.6 |
+| | Qwen2.5-1.5B-Instruct | 110 | 1 | 16/25 | 8/10 | 4/10 | 4/5 | 6/25 | 3.90 | 1709.6 |
+ | 256 | 1 | 18/25 | 8/10 | 6/10 | 4/5 | 5/25 | 4.58 | 1732.1 |
 | Phi-3.5 Mini (3.8B) | 256 | 1 | 19/25 | 8/10 | 6/10 | 5/5 | 4/25 | 13.27 | 4349.9 |
 
 The first two rows preserve the original passage-count comparison. Comparing rows one and three isolates model size with identical retrieved text on all 25 questions. Comparing rows three and four isolates the passage length limit. Longer passages can change both the BM25 ranking and which sentences reach the model. All one-passage runs passed exactly one contiguous excerpt to the model. The prompt, decoding settings, CPU thread count, document, questions and references stayed fixed.
